@@ -1,0 +1,10 @@
+{
+  "name": "wombat-wallet-tools",
+  "private": true,
+  "description": "Helper scripts for Wombat Wallet (screenshot generation)",
+  "scripts": { "screenshots": "node shoot.js" },
+  "devDependencies": {
+    "playwright": "^1.48.0",
+    "xlsx-js-style": "1.2.0"
+  }
+}
